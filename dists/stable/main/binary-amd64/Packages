@@ -1,0 +1,52 @@
+Package: pymchelper
+Maintainer: Leszek Grzanka
+Architecture: amd64
+Version: 2.10.0
+Depends: libc6 (>= 2.12), pymchelper-convertmc (=2.10.0), pymchelper-mcscripter (=2.10.0), pymchelper-plan2sobp (=2.10.0)
+Filename: pool/main/p/pymchelper/pymchelper.deb
+Size: 512
+MD5sum: 2d50cf8578e7966351958eba436d4395
+SHA1: fedd40272fe19cdb06f0c95633300b4b5d4783cf
+SHA256: b84101cde29262a80cf67d8cd6a750ab3451f18a8dd9815c797410765837fc91
+SHA512: 673718aa4449a8c36cc4e40f2553e27ffc15a1d8edfbde80662cc709e6405f045e99520ed63367335bb039b0be8684fa2e7eccf2d5c190e669a0daafaa55436e
+Description: pymchelper
+
+Package: pymchelper-convertmc
+Maintainer: Leszek Grzanka
+Architecture: amd64
+Version: 2.10.0
+Depends: libc6 (>= 2.12)
+Filename: pool/main/p/pymchelper-convertmc/pymchelper-convertmc.deb
+Size: 41379688
+MD5sum: fa9b1d05fa380a773e6d90f9f3a437ef
+SHA1: 9f06f370944e15fe7bc9816a65695e11cb88ef0c
+SHA256: 8954167fe03dc78c99b1fa8dc86deda414a819d6fafed3f937419117e2333178
+SHA512: eeb92fb74cfd4be106cf630971e7c0680d44d279a459648333130985fc234f02d5aaa5005939ed35c611ab62837f09bc31258ea48f6ec0408bea96778708cced
+Description: pymchelper convertmc
+
+Package: pymchelper-mcscripter
+Maintainer: Leszek Grzanka
+Architecture: amd64
+Version: 2.10.0
+Depends: libc6 (>= 2.12)
+Filename: pool/main/p/pymchelper-mcscripter/pymchelper-mcscripter.deb
+Size: 5984448
+MD5sum: afb4f6a341831003b89f5909638f5ef0
+SHA1: b3ae34cdbf63b65df9772d396181ed1687318b05
+SHA256: daff732ed76db862d2cf9f60382f6a796d0041b5d825e3cf34ce755a6e1774d8
+SHA512: fbda2270d41b3eef2a9c6ec9bab11e9ff3aaf08f826a970bd6e917ba5f3802fa1798f24697da573ca19bd6f90b85f42de5e962c085baae4add233954f62be64a
+Description: pymchelper mcscripter
+
+Package: pymchelper-plan2sobp
+Maintainer: Leszek Grzanka
+Architecture: amd64
+Version: 2.10.0
+Depends: libc6 (>= 2.12)
+Filename: pool/main/p/pymchelper-plan2sobp/pymchelper-plan2sobp.deb
+Size: 25074058
+MD5sum: 7bda3c9a4337fa602602fbe4b6860d5f
+SHA1: 83af6c4659ddba413d0be8150ef4886c09541914
+SHA256: 2e62a60b511c1096c7304e99784d7342fc620e764845fc32261f25b29b59848c
+SHA512: 81d0e11d0cbfa4dfd189760b48a7610389071ee974d49ed3a65b82a6e6da6bedd9903388dfbed62e6a83c4647ded05edd1aed083cee84fe81f3b5740e9e43dee
+Description: pymchelper plan2sobp
+
